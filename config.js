@@ -23,7 +23,7 @@ const SITE_CONFIG = {
 // API站点配置
 const API_SITES = {
       iqiyizyapi: {
-        name: '🎬-爱奇艺-',
+        name: '🎬爱奇艺',
         api: 'https://iqiyizyapi.com/api.php/provide/vod',
         detail: 'https://iqiyizyapi.com',
     },
@@ -158,7 +158,7 @@ const API_SITES = {
       detail: 'https://www.haohuazy.com',
     },
     bdzy1com: {
-      name: '🎬百度云zy',
+      name: '🎬百度云',
       api: 'https://pz.168188.dpdns.org/?url=https://api.apibdzy.com/api.php/provide/vod',
       detail: 'https://bdzy1.com',
     },
@@ -178,12 +178,12 @@ const API_SITES = {
       detail: 'https://91md.me',
     },
     91jpzywcom: {
-      name: '🔞91-精品-',
+      name: '🔞91-精品',
       api: 'https://91jpzyw.com/api.php/provide/vod',
       detail: 'https://91jpzyw.com',
     },
     lbapibycom: {
-      name: '🔞--AIvin-',
+      name: '🔞AIvin',
       api: 'http://lbapiby.com/api.php/provide/vod',
       detail: 'http://lbapiby.com',
     },
@@ -218,7 +218,7 @@ const API_SITES = {
       detail: 'https://www.jingpinx.com',
     },
     apilsbzy1com: {
-      name: '🔞-老色逼-',
+      name: '🔞老色逼',
       api: 'https://apilsbzy1.com/api.php/provide/vod',
       detail: 'https://apilsbzy1.com',
     },
@@ -243,7 +243,7 @@ const API_SITES = {
       detail: 'https://hsckzy.xyz',
     },
     apidanaizicom: {
-      name: '🔞-大奶子-',
+      name: '🔞大奶子',
       api: 'https://apidanaizi.com/api.php/provide/vod',
       detail: 'https://apidanaizi.com',
     },
@@ -278,7 +278,7 @@ const API_SITES = {
       detail: 'https://shayuapi.com',
     },
     xzytv: {
-      name: '🔞-幸资源-',
+      name: '🔞幸资源',
       api: 'https://xzybb2.com/api.php/provide/vod',
       detail: 'https://xzytv.com',
     },
