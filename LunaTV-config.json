@@ -2,7 +2,7 @@
   "cache_time": 7200,
   "api_site": {
     "iqiyizyapi.com": {
-      "name": "🎬-爱奇艺",
+      "name": "🎬爱奇艺",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "detail": "https://iqiyizyapi.com"
     },
@@ -268,12 +268,12 @@
       "detail": "https://91md.me"
     },
     "91jpzyw.com": {
-      "name": "🔞91-精品-",
+      "name": "🔞91精品",
       "api": "https://91jpzyw.com/api.php/provide/vod",
       "detail": "https://91jpzyw.com"
     },
     "lbapiby.com": {
-      "name": "🔞--AIvin-",
+      "name": "🔞AIvin",
       "api": "http://lbapiby.com/api.php/provide/vod",
       "detail": "http://lbapiby.com"
     },
@@ -293,7 +293,7 @@
       "detail": "http://fhapi9.com"
     },
     "apilsbzy1.com": {
-      "name": "🔞-老色逼-",
+      "name": "🔞老色逼",
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "detail": "https://apilsbzy1.com"
     },
@@ -313,7 +313,7 @@
       "detail": "https://hsckzy.xyz"
     },
     "apidanaizi.com": {
-      "name": "🔞-大奶子-",
+      "name": "🔞大奶子",
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "detail": "https://apidanaizi.com"
     },
@@ -348,7 +348,7 @@
       "detail": "https://shayuapi.com"
     },
     "xzytv.com": {
-      "name": "🔞-幸资源-",
+      "name": "🔞幸资源",
       "api": "https://xzybb2.com/api.php/provide/vod",
       "detail": "https://xzytv.com"
     },
@@ -384,7 +384,7 @@
     },
     "ckzy.me": {
       "_comment": "无搜索结果",
-      "name": "🔞 CK-资源",
+      "name": "🔞CK-资源",
       "api": "https://ckzy.me/api.php/provide/vod",
       "detail": "https://ckzy.me"
     },
@@ -407,13 +407,13 @@
     },
     "www.msnii.com": {
       "_comment": "JSON 里所有中文字符为 Unicode 编码",
-      "name": "🔞-美少女-",
+      "name": "🔞美少女",
       "api": "https://www.msnii.com/api/json.php",
       "detail": "https://www.msnii.com"
     },
     "www.pgxdy.com": {
       "_comment": "JSON 里所有中文字符为 Unicode 编码",
-      "name": "🔞-黄AVZY",
+      "name": "🔞黄AVZY",
       "api": "https://www.pgxdy.com/api/json.php",
       "detail": "https://www.pgxdy.com"
     },
@@ -426,7 +426,7 @@
     "xingba111.com": {
       "_comment": "403 Forbidden",
       "name": "🔞杏吧资源",
-      "api": "https://pz.168188.dpdns.org/?url=https://xingba222.com/api.php/provide/vod",
+      "api": "https://xingba222.com/api.php/provide/vod",
       "detail": "https://xingba111.com"
     },
     "dadizy11.com": {
@@ -443,7 +443,7 @@
     },
     "aosikazy.com": {
       "_comment": "禁止搜索结果",
-      "name": "🔞-奥斯卡-",
+      "name": "🔞奥斯卡",
       "api": "https://aosikazy.com/api.php/provide/vod",
       "detail": "https://aosikazy.com"
     },
@@ -456,7 +456,7 @@
   } ,
  "lives": {
     "iptv_main": {
-      "name": "裤佬直播",
+      "name": "豆豆直播",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u",
       "epg": "https://11.112114.xyz/pp.xml"
     }
