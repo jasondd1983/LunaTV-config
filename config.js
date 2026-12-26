@@ -27,6 +27,26 @@ const API_SITES = {
         api: 'https://iqiyizyapi.com/api.php/provide/vod',
         detail: 'https://iqiyizyapi.com',
     },
+	  "changzhang": {
+      "name": "🎬厂长",
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8/",
+      "detail": "https://api.changzhang.tv"
+    },
+	  "mujiziyuan00": {
+      "name": "🎬母鸡",
+      "api": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
+      "detail": "https://mujiziyuan00.com"
+    },
+	  "5o5k": {
+      "name": "🎬蘑菇",
+      "api": "https://www.5o5k.com/api.php/provide/vod/",
+      "detail": "https://www.5o5k.com"
+    },
+	  "ysxq": {
+      "name": "🎬星球",
+      "api": "https://www.ysxq.cc/api.php/provide/vod/",
+      "detail": "https://www.ysxq.cc"
+    },
     dbzy: {
       name: '🎬豆瓣资源',
       api: 'https://caiji.dbzy5.com/api.php/provide/vod',
